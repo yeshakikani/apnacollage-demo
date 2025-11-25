@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>food website</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.0/slick-theme.min.css"
+    integrity="sha512-17EgCFERpgZKcm0j0fEq1YCJuyAWdz9KUtv1EjVuaOz8pDnh/0nZxmU6BBXwaaxqoi9PQXnRWqlcDB027hgv9A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.0/slick.css"
+    integrity="sha512-wR4oNhLBHf7smjy0K4oqzdWumd+r5/+6QO/vDda76MW5iug4PT7v86FoEkySIJft3XA0Ae6axhIvHrqwm793Nw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <script defer src="main.js"></script>
+
+
+</head>
+
+<body>
+
+  <!-- header part -->
+  <header>
+    <nav class="navbar flex between wrapper">
+      <div class="logo">
+        <a href="#" class="logo-txt"> restua<span>runt</span>
+        </a>
+      </div>
+
+      <!-- mobile menu -->
+
+      <i class="fa-solid  menu-btn" onclick="toggleMenu()"></i>
+
+
+      <!-- desktop menu -->
+      <ul class="navlist flex gap-3">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">View</a></li>
+        <li><a href="#">About us</a></li>
+      </ul>
+
+
+      <div class="desktop-action flex">
+        <a href="#" class="cart-icon" style="margin-right: 25px">
+          <i class="fa-solid fa-bag-shopping"></i>
+
+        </a>
+
+
+        <div class="desktop-action">
+
+          <a href="#" class="btn">
+            Sign in
+            &nbsp;
+            <i class="fa-solid fa-right-from-bracket"></i>
+          </a>
+
+
+        </div>
+
+        <!-- mobile menu -->
+
+         <!-- <ul class="mobile-menu">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">service</a></li>
+          <li><a href="#">About us</a></li>
+        </ul>
+        <li>
+          <a href="#" class="btn">
+            Sign in
+            &nbsp;
+            <i class="fa-solid fa-right-from-bracket"></i>
+          </a>
+
+
+        </li>   -->
+
+    </nav>
+  </header>
+
+
+
+  <!-- section part -->
+  <main>
+    <section>
+      <div class="hero-section flex wrapper gap-4">
+        <div class="content">
+          <h1>Enjoy your <span>food</span></h1>
+          <p class="para">
+            we will fill your tummy
+          </p>
+
+
+
+          <div class="social-icon">
+            <a href="#" class="btn">order now</a>
+
+            <a href="#" class="social-icon">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="#" class="social-icon">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="#" class="social-icon">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#" class="social-icon">
+              <i class="fa-brands fa-google"></i>
+            </a>
+
+          </div>
+        </div>
+
+        <div class="image-container">
+          <img
+            src="https://img.freepik.com/premium-vector/chef-pan-with-spoon-pan-pasta_1087929-12778.jpg?semt=ais_hybrid&w=740&q=80">
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrapper p-top">
+        <div class="text-center  ">
+          <h5>Our Menu</h5>
+          <h2>The Most Popular</h2><br><br>
+        </div>
+      </div>
+      <div>
+        <div class="flex text-center">
+          <div class="service-card">
+            <div class="images-container">
+              <img
+                src="https://www.shutterstock.com/image-vector/easy-icon-perfect-simplicity-usability-260nw-2484525261.jpg">
+            </div>
+            <h3>Easy to order</h3>
+            <p>you only need a few steps in ordering.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="images-container">
+              <img src="https://www.shutterstock.com/image-vector/food-delivery-man-rides-yellow-260nw-2079872647.jpg">
+            </div>
+            <h3>fast delivery</h3>
+            <p>Delivery that is always ontime even faster.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="images-container">
+              <img
+                src="https://static.vecteezy.com/system/resources/thumbnails/003/678/261/small_2x/quality-badge-icon-design-medal-and-ribbon-illustration-free-vector.jpg">
+            </div>
+            <h3>Best Quality</h3>
+            <p>not only fast for us in quality is also number one.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="images-container">
+              <img src="https://icons.veryicon.com/png/o/business/blue-2/location-18.png">
+            </div>
+            <h3>fast delivery</h3>
+            <p>Delivery that is always ontime even faster.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrapper p-top">
+        <div class="text-center  ">
+          <h5>Our Menu</h5>
+          <h2>The Most Popular</h2><br><br>
+        </div>
+
+        <div class="card-list text-center flex mt-4 gap-3">
+          <div class="order-card ">
+            <div class="card-image">
+              <img
+                src="https://png.pngtree.com/png-clipart/20241108/original/pngtree-delicious-and-testy-cheese-burger-png-image_16763714.png">
+            </div>
+            <h4>Double Beef Burger</h4>
+            <h4 class="Price">200</h4>
+            <a href="#" class="btn"> add to card</a>
+          </div>
+          <div class="order-card ">
+            <div class="card-image">
+              <img
+                src="https://png.pngtree.com/png-clipart/20241108/original/pngtree-delicious-and-testy-cheese-burger-png-image_16763714.png">
+            </div>
+            <h4>Double Beef Burger</h4>
+            <h4 class="Price">200</h4>
+            <a href="#" class="btn"> add to card</a>
+          </div>
+
+
+
+
+
+          <div class="order-card ">
+            <div class="card-image">
+              <img
+                src="https://png.pngtree.com/png-clipart/20241108/original/pngtree-delicious-and-testy-cheese-burger-png-image_16763714.png">
+            </div>
+            <h4>Double Beef Burger</h4>
+            <h4 class="Price">200</h4>
+            <a href="#" class="btn"> add to card</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrapper p-top flex gap-3">
+        <div class="image-container">
+          <img src="images/ph1.png">
+        </div>
+
+        <div class="content">
+          <h5>our review</h5>
+          <h2>what they say?</h2>
+
+          <div class="review-container">
+
+            <div class="">
+              <div class="review-slider">
+                <div class="swiper-slide">
+                  <div flex gap-2>
+                    <div class="profile">
+                      <img src="images/profile1.jpeg">
+                    </div>
+                    <div>
+                      <h4>pujan hawkins</h4>
+                      <div class="mt-half">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <p>
+                    food is the best,many delicious food.
+                    
+                  </p>
+                </div>
+
+                <div class="swiper-slide">
+                  <div flex gap-2>
+                    <div class="profile">
+                      <img src="images/profile2.jpeg">
+                    </div>
+                    <div>
+                      <h4>yesha kikani</h4>
+                      <div class="mt-half">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <p>
+                    delicious food and good service.
+                  </p>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="flex gap-2">
+                    <div class="profile">
+                      <img src="images/profile3.jpeg">
+                    </div>
+                    <div>
+                      <h4>chaman devi</h4>
+                      <div class="mt-half">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <p>
+                    wow i like it this food.
+                  </p>
+                </div>
+                <!-- <div class="swiper-slide">Slide 2</div>
+              <div class="swiper-slide">Slide 3</div>   -->
+              </div>
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+
+
+    <section>
+      <div class="wrapper p-top ">
+        <div class="app-container flex ">
+          <div class="app-image">
+            <img src="images/mobile-app.png">
+          </div>
+
+          <div class="content" style="margin-left: 1px">
+            <h5>Our Application</h5>
+            <h2>Simple Way to Order Your Food</h2>
+            <p class="para m-auto">
+              Discover food wherever and whenever and get your food delievery quickly
+            </p>
+            <a href="#" class="btn">Get the App</a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class=" text-center">
+        <div class="wrapper p-top ">
+          <h5>Our Subscribe</h5>
+          <h2>sunscribe to our newsletter</h2>
+          <p class="para m-auto ">
+            food is the best,many delicious meal the service is also very good.i love it food.
+          </p>
+        </div>
+        <div class="email">
+          <label class="input-container flex ">
+            <input type="email" name="email" id="email" placeholder="enter your email address" autocomplete="off" style="border-left-width: 0px;
+                 border-right-width: 0px;
+                 border-top-width: 0px;
+                 border-bottom-width: 0px;">
+            <a href="#" class="btn">Subscribe</a>
+          </label>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+
+  <footer>
+
+    <div class="footer-container">
+      <div class="flex wrapper">
+        <div class="footer-wrapper ">
+          <a href="#" class="logo">
+            <h3>foodie</h3>
+          </a>
+
+          <p class="mt-one-half ">
+            I hope you like it.
+          </p>
+
+          <div class="flex gap-2">
+
+
+            <a href="#" class="social-icon">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="#" class="social-icon">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="#" class="social-icon">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#" class="social-icon">
+              <i class="fa-brands fa-google"></i>
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.0/slick.min.js"
+    integrity="sha512-XtmMtDEcNz2j7ekrtHvOVR4iwwaD6o/FUJe6+Zq+HgcCsk3kj4uSQQR8weQ2QVj1o0Pk6PwYLohm206ZzNfubg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+
+
+  <script>
+    function toggleMenu() {
+      document.querySelector(".navlist").classList.toggle("show");
+    }
+  </script>
+
+
+</body>
+
+</html>

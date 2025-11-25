@@ -1,0 +1,384 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right, #fff, #f5f5f5);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body, html {
+    overflow-x: hidden;
+}
+
+/* GLOBAL */
+a {
+    text-decoration: none;
+    color: black;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 1rem;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+.between {
+    justify-content: space-between;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.gap-3 {
+    gap: 2rem;
+}
+
+.p-top {
+    padding-top: 4rem;
+}
+
+/* BUTTON */
+.btn {
+    padding: .7rem 0.6rem;
+    background: gold;
+    border-radius: .8rem;
+    color: white;
+    font-weight: bold;
+    display: inline-block;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: black;
+}
+
+/* NAVBAR */
+.navbar {
+    padding: 1.5rem 0;
+}
+
+.navlist {
+    display: flex;
+    gap: 2rem;
+}
+
+.logo-txt {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: orange;
+}
+
+.logo-txt span {
+    color: black;
+}
+
+/* MOBILE MENU BUTTON */
+.menu-btn {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+.hero-section {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+    padding-top: 2rem;
+}
+
+.hero-section .content {
+    flex: 1 1 400px;
+}
+
+.hero-section img {
+    max-width: 450px;
+    height: auto;
+    margin: auto;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+h1 span {
+    color: gold;
+}
+
+.para {
+    margin-top: 1rem;
+}
+
+.social-icon {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.social-icon i {
+    font-size: 1.5rem;
+}
+
+/* SERVICES */
+.service-card {
+    flex: 1;
+    min-width: 220px;
+    padding: 1rem;
+}
+
+.service-card img {
+    height: 160px;
+    object-fit: contain;
+}
+
+h3 {
+    margin-top: .8rem;
+}
+
+/* MENU CARDS */
+.card-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.order-card {
+    background: white;
+    border: 2px solid gold;
+    padding: 1rem;
+    border-radius: 1.5rem;
+    width: 260px;
+    margin: 1rem;
+    transition: .3s;
+}
+
+.order-card img {
+    height: 180px;
+    object-fit: contain;
+}
+
+.Price {
+    color: gold;
+    margin: .5rem 0;
+}
+
+/* REVIEW */
+.review-container {
+    max-width: 500px;
+}
+
+.profile {
+    width: 60px;
+    height: 60px;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fa-star {
+    color: gold;
+}
+
+/* APP SECTION */
+.app-container {
+    background: rgb(245, 234, 180);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.app-container img {
+    max-width: 300px;
+}
+
+/* SUBSCRIBE */
+.input-container {
+    display: flex;
+    background: white;
+    padding: .6rem;
+    border-radius: .8rem;
+    max-width: 500px;
+    margin: 2rem auto;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .15);
+}
+
+input[type="email"] {
+    flex: 1;
+    border: none;
+    padding: .6rem;
+    font-size: 1rem;
+    outline: none;
+}
+
+/* FOOTER */
+.footer-container {
+    background: gold;
+    padding: 2rem 0;
+    margin-top: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.footer-wrapper {
+    text-align: center;
+}
+
+.footer-wrapper i {
+    font-size: 1.4rem;
+}
+
+.footer-wrapper .flex {
+    justify-content: center;
+}
+
+/* --------------------------------- */
+/* RESPONSIVE DESIGN */
+/* --------------------------------- */
+/* TABLET (900px) */
+@media (max-width: 900px) {
+
+    /* Navbar */
+    .navlist {
+        display: none;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+    /* Hero Section */
+    .hero-section {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .para {
+        margin: auto;
+    }
+}
+
+/* MOBILE (600px) */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section img {
+        max-width: 300px;
+    }
+
+    .flex.text-center {
+        flex-wrap: wrap;
+        gap: 1.5rem;
+    }
+
+    .flex.text-center .service-card {
+        min-width: 50%;
+        box-sizing: border-box;
+        text-align: center;
+        padding: 0.5rem;
+    }
+
+    .service-card {
+        min-width: 220px;
+        padding: 1rem;
+    }
+
+    .order-card {
+        width: 100%;
+        margin: 0 auto 1.5rem;
+    }
+
+    .app-container {
+        text-align: center;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .input-container {
+        flex-direction: column;
+        gap: .8rem;
+        padding: 1rem;
+    }
+
+    input[type="email"] {
+        width: 100%;
+    }
+
+    /* Added styles for review slider text responsiveness and wrapping */
+    .review-slider .swiper-slide p {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        white-space: normal;
+        font-size: 0.9rem;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .review-slider .swiper-slide {
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 0 0.5rem;
+    }
+}
+
+/* Styles for review slider text wrapping & responsiveness */
+.review-slider .swiper-slide p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Constrain swiper-slide width and add horizontal padding */
+.review-slider .swiper-slide {
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0 1rem;
+}
+
+
+ /* Navbar */
+    .navlist {
+        display: none;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+    /* Hero Section */
+    .hero-section {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .para {
+        margin: auto;
+    }
