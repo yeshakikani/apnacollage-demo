@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fruit Cut Game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    background:#111;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+    font-family: Arial, sans-serif;
+}
+
+#gameWrapper{
+    position:relative;
+}
+
+canvas{
+    background:linear-gradient(#2c3e50,#000);
+    border-radius:10px;
+}
+
+#scoreBoard{
+    position:absolute;
+    top:10px;
+    left:10px;
+    color:white;
+    font-size:22px;
+}
+
+#startScreen{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:6px;
+    background:#f39c12;
+    color:black;
+}
+</style>
+</head>
+
+<body>
+
+<div id="gameWrapper">
+<canvas id="game"></canvas>
+
+<div id="scoreBoard">Score: 0</div>
+
+<div id="startScreen">
+<h1>🍉 Fruit Cut Game</h1>
+<button onclick="startGame()">Start Game</button>
+</div>
+
+</div>
+
+<script>
+const canvas = document.getElementById("game");
+const ctx = canvas.getContext("2d");
+
+function resize(){
+    canvas.width = window.innerWidth * 0.9;
+    canvas.height = window.innerHeight * 0.8;
+}
+resize();
+window.addEventListener("resize", resize);
+
+let fruits=[];
+let score=0;
+let running=false;
+
+class Fruit{
+    constructor(){
+        this.radius=20;
+        this.x=Math.random()*canvas.width;
+        this.y=canvas.height+30;
+        this.vx=(Math.random()-0.5)*3;
+        this.vy=-(8+Math.random()*5);
+        this.gravity=0.25;
+        this.sliced=false;
+        this.color=`hsl(${Math.random()*360},80%,60%)`;
+    }
+
+    update(){
+        this.vy+=this.gravity;
+        this.x+=this.vx;
+        this.y+=this.vy;
+    }
+
+    draw(){
+        ctx.beginPath();
+        ctx.arc(this.x,this.y,this.radius,0,Math.PI*2);
+        ctx.fillStyle=this.color;
+        ctx.fill();
+    }
+}
+
+function spawnFruit(){
+    if(running){
+        fruits.push(new Fruit());
+    }
+}
+
+setInterval(spawnFruit,700);
+
+function draw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+
+    fruits.forEach((fruit,i)=>{
+        fruit.update();
+        fruit.draw();
+
+        if(fruit.y>canvas.height+50){
+            fruits.splice(i,1);
+        }
+    });
+
+    requestAnimationFrame(draw);
+}
+
+draw();
+
+function slice(x,y){
+    fruits.forEach((fruit,i)=>{
+        let dx=x-fruit.x;
+        let dy=y-fruit.y;
+        let dist=Math.sqrt(dx*dx+dy*dy);
+
+        if(dist<fruit.radius){
+            fruits.splice(i,1);
+            score++;
+            document.getElementById("scoreBoard").innerText="Score: "+score;
+        }
+    });
+}
+
+// Mouse
+canvas.addEventListener("mousemove",e=>{
+    if(e.buttons==1) slice(e.offsetX,e.offsetY);
+});
+
+// Touch
+canvas.addEventListener("touchmove",e=>{
+    let rect=canvas.getBoundingClientRect();
+    let t=e.touches[0];
+    slice(t.clientX-rect.left,t.clientY-rect.top);
+});
+
+function startGame(){
+    score=0;
+    fruits=[];
+    running=true;
+    document.getElementById("scoreBoard").innerText="Score: 0";
+    document.getElementById("startScreen").style.display="none";
+}
+</script>
+
+</body>
+</html>

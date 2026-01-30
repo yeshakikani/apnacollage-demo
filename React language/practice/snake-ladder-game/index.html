@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎃 Snake & Ladder – Horror Edition 🎃</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎃 Snake & Ladder – Horror Edition 🎃</h1>
+<h2 id="turn">Player 1 Turn</h2>
+
+<div class="game-area">
+  <div class="board-wrapper">
+    <img src="assets/snake.png" class="snake-img">
+    <img src="assets/ladder.png" class="ladder-img">
+    <div class="board" id="board"></div>
+  </div>
+</div>
+
+<div class="controls">
+  <img src="assets/dice.gif" class="dice" onclick="rollDice()">
+  <p id="diceText">Dice: -</p>
+  <p>🔴 Player 1: <span id="p1">1</span></p>
+  <p>🔵 Player 2: <span id="p2">1</span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

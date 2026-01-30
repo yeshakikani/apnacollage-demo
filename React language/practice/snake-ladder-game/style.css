@@ -1,0 +1,68 @@
+body {
+  background: radial-gradient(#000, #1a0a0a);
+  color: orange;
+  text-align: center;
+  font-family: Arial;
+}
+
+.game-area {
+  display: flex;
+  justify-content: center;
+}
+
+.board-wrapper {
+  position: relative;
+}
+
+.board {
+  width: 400px;
+  height: 400px;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  border: 6px solid orange;
+  background: #2b0f0f;
+}
+
+.cell {
+  border: 1px solid #3a1a1a;
+  font-size: 12px;
+  color: #ffb347;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.snake-img {
+  position: absolute;
+  width: 350px;
+  top: 30px;
+  left: 25px;
+  opacity: 0.9;
+}
+
+.ladder-img {
+  position: absolute;
+  width: 120px;
+  bottom: 30px;
+  right: 40px;
+}
+
+.player1 {
+  width: 14px;
+  height: 14px;
+  background: red;
+  border-radius: 50%;
+}
+
+.player2 {
+  width: 14px;
+  height: 14px;
+  background: cyan;
+  border-radius: 50%;
+}
+
+.dice {
+  width: 80px;
+  cursor: pointer;
+  margin-top: 20px;
+}

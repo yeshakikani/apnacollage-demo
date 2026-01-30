@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+</head>
+<body>
+  <h1>javascript</h1>
+  <p id="demo"> html content</p>
+  
+  <button type="button" onclick='document.getElementById("demo").innerHTML = "Hello javaScript!"'>
+    click me!
+  </button>
+  
+  
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+<h1>heloo</h1>
+<p id="demo1">hvxqkgsqbsvkUGSU</p>
+
+<button type="button" onclick="document.getElementById('demo1').style.fontSize='35px'"> click me</button>
+
+
+
+
+
+<h1>What Can JavaScript Do?</h1>
+    <p id="demo2">JavaScript can hide HTML elements.</p>
+ 
+      <button type="button" onclick="document.getElementById('demo2').style.display = 'none'"> click me</button>
+
+
+
+      <h1>What Can do?</h1>
+      <p> javaScript hello</p>
+    <p id="demo3" style="display: none;">JavaScript can hide HTML elements.</p>
+ 
+      <button type="button" onclick="document.getElementById('demo3').style.display = 'block'"> click me</button>
+
+
+      
+  
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h2>js comparisons</h2>
+  <p>click the button</p>
+  <input id="age" value="18"/>
+  <button onclick="myFunction()">try it</button>
+  <p id="demo4"></p>
+  <script>
+    function myFunction(){
+      let voteable;
+      let age=Number(document.getElementById("age").value);
+        if(isNaN(age)) {
+          voteable="input is not a number";
+        } else {
+          voteable=(age<18)? "Too young":"old enough";
+
+        }
+
+        document.getElementById("demo4").innerHTML = voteable + " to vote ";
+        }
+    
+  </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h2>js comparisons</h2>
+  <p>click the button</p>
+
+<p id="demo5"></p>
+  <script >const hour = new Date().getHours();
+   let greeting;
+    if(hour < 18){
+      greeting="good day";
+     }else{
+      greeting="good evening";
+     }
+    document.getElementById("demo5").innerHTML=greeting;
+</script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript if .. else</h1>
+
+<p>A time-based greeting:</p>
+
+<p id="demo"></p>
+
+<script>
+const hour = new Date().getHours(); 
+let greeting;
+
+if (hour < 18) {
+  greeting = "Good day";
+} else {
+  greeting = "Good evening";
+}
+
+document.getElementById("demo").innerHTML = greeting;
+</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h2>helloooooooo</h2>
+  <p id="demo6"></p>
+  <script>
+    let text;
+    if (Math.random() < 0.5) 
+    {
+      text="<a href='https://www.w3schools.com/'>visit W3Schools</a>";
+
+    }else{
+      text="<a href='https://wwf.org'>visit WWF</a>";
+    } 
+    document.getElementById(demo6).innerHTML=text;
+
+    </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Math.random()</h2>
+
+<p id="demo7"></p>
+
+<script>
+let text;
+if (Math.random() < 0.5) {
+  text = "<a href='https://w3schools.com'>Visit W3Schools</a>";
+} else {
+  text = "<a href='https://wwf.org'>Visit WWF</a>";
+}
+document.getElementById("demo7").innerHTML = text;
+</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1> javascript operator</h1>
+  <p id="demo8"></p>
+  let price=10;
+  let isMe
+  
+</body>
+</html>
+
+
+<html>
+
+<body>
+    <h1>hello</h1>
+    <p>i want to talk to you</p>
+    <p id="demo"></p>
+    <script>
+        let text;
+        switch (new date().getday()) {
+            case 4:
+            case 5:
+                text = "soon it is";
+                break;
+            case 0:
+            case 4:
+                text = "soon it is";
+                break;
+                default:text="looking";
+        }
+        document.getElementById("demo").innerHTML=text;
+    </script>
+</body>
+
+</html>
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Boolean</h1>
+<h2>Use Case: Equality</h2>
+
+<p id="demo1"></p>
+
+<script>
+let x = 5;
+document.getElementById("demo1").innerHTML = (x == 8);
+</script>
+
+</body>
+</html>
+
+
+
+
